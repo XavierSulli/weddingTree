@@ -1,0 +1,3 @@
+[submodule "Kicad-librairies"]
+	path = Kicad-librairies
+	url = git@github.com:XavierSulli/Kicad-librairies.git
